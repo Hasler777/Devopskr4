@@ -1,0 +1,7 @@
+github_owner       = "Hasler777"
+enable_review      = false
+collaborator_login = ""
+enable_webhook     = false
+webhook_url        = ""
+webhook_active     = false
+events             = ["issues", "pull_request"]
